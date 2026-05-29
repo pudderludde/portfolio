@@ -30,7 +30,7 @@ export default function Home() {
             LinkedIn
           </a>
           <a
-            href="mailto:ludvikbraathen@gmail.com"
+            href="mailto:ludvikb@online.no"
             className="text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors"
           >
             Email
