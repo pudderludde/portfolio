@@ -14,7 +14,7 @@ export default function Home() {
         </p>
         <div className="mt-6 flex gap-5 text-sm">
           <a
-            href="https://github.com/"
+            href="https://github.com/pudderludde"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors"
@@ -22,7 +22,7 @@ export default function Home() {
             GitHub
           </a>
           <a
-            href="https://linkedin.com/in/"
+            href="https://www.linkedin.com/in/ludvik-braathen-872932236/"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-500 hover:text-neutral-900 dark:hover:text-neutral-100 transition-colors"
