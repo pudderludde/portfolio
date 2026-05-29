@@ -66,7 +66,22 @@ export default function Home() {
               </a>
             </li>
           */}
-          <li className="text-neutral-400 text-sm italic">Coming soon.</li>
+          <li>
+            <a
+              href="https://pudderludde.github.io/ntnu-course-map/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-start justify-between gap-4"
+            >
+              <div>
+                <p className="font-medium group-hover:underline">NTNU Course Map</p>
+                <p className="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                  An interactive visualization of course dependencies at NTNU. Built a web scraper to collect course data, then mapped prerequisites and specialisation tracks so students can explore how subjects connect and plan their degree more easily.
+                </p>
+              </div>
+              <span className="text-xs text-neutral-400 whitespace-nowrap mt-1">2024</span>
+            </a>
+          </li>
         </ul>
       </section>
     </main>
