@@ -68,6 +68,22 @@ export default function Home() {
           */}
           <li>
             <a
+              href="https://surf-monitor-no.vercel.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-start justify-between gap-4"
+            >
+              <div>
+                <p className="font-medium group-hover:underline">Surf Monitor</p>
+                <p className="text-sm text-neutral-500 dark:text-neutral-400 mt-1">
+                  A full-stack weather alert platform where users set custom monitors for any location — specifying conditions like wind speed and direction — and receive automatic email alerts when yr.no forecasts a match, plus a follow-up when the window passes. Built with Next.js, Supabase, and the MET Norway API, with an interactive map for spot selection and edge-triggered notifications to avoid inbox spam.
+                </p>
+              </div>
+              <span className="text-xs text-neutral-400 whitespace-nowrap mt-1">2026</span>
+            </a>
+          </li>
+          <li>
+            <a
               href="https://pudderludde.github.io/ntnu-course-map/"
               target="_blank"
               rel="noopener noreferrer"
